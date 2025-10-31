@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Swaraj Shelar</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <style>
+        .bg-corporate {
+            background-color: #1a3a6b !important;
+        }
+        .bg-corporate-light {
+            background-color: #f5f7fa !important;
+        }
+        .bg-corporate-dark {
+            background-color: #0a1f3d !important;
+        }
+        .card {
+            transition: transform 0.3s ease;
+            border: none;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .section-heading {
+            position: relative;
+            padding-bottom: 15px;
+        }
+        .section-heading:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 3px;
+            background-color: #1a3a6b;
+        }
+        .profile-img-large {
+            border: 5px solid #fff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+    </style>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/">Swaraj Shelar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="py-5 mt-5 bg-primary text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="text-center mb-5">
+                        <h1 class="display-4 fw-bold text-white">About Me</h1>
+                        <p class="lead text-light">Get to know more about my journey, interests, and what drives me</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <div class="about-image text-center">
+                        <img src="swaraj.jpg" alt="Swaraj Shelar" class="profile-img-large img-fluid rounded-circle shadow-lg mb-4">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="h3 fw-bold mb-4">Hello! I'm Swaraj Shelar</h2>
+                    <p class="mb-4">
+                        I'm a passionate Software Engineering student with a deep love for technology and innovation. 
+                        My journey in the world of programming started with curiosity and has evolved into a mission 
+                        to create solutions that make a real difference in people's lives.
+                    </p>
+                    <p class="mb-4">
+                        Beyond coding, I’m deeply engaged in activities that shape my character and strengthen my mindset. 
+                        As a Football Captain, I’ve learned the importance of teamwork, discipline, and strategy—skills that 
+                        translate directly into my approach to software development and problem-solving. My love for 
+                        adventuring keeps me curious and adaptable, always ready to face challenges head-on.
+                    </p>
+                    <p class="mb-4">
+                    I’m also passionate about science and innovation. Whether I’m exploring new technologies, 
+                    experimenting with creative ideas, or pushing boundaries through hands-on projects, 
+                    I approach every challenge with enthusiasm, curiosity, and determination to learn and grow.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roles & Experience -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Roles & Experience</h2>
+                <p class="lead">The different hats I wear</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5">
+                    <div class="card h-100 shadow-sm bg-dark text-white">
+                        <div class="card-body text-center">
+                            <i class="fas fa-laptop-code fa-4x text-info mb-3"></i>
+                            <h5 class="card-title">IT Student</h5>
+                            <p class="card-text">
+                                Currently pursuing my degree in Information Technology, focusing on software development, 
+                                web technologies, and modern IT practices. Passionate about learning new technologies 
+                                and creating innovative solutions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="card h-100 shadow-sm bg-dark text-white">
+                        <div class="card-body text-center">
+                            <i class="fas fa-futbol fa-4x text-info mb-3"></i>
+                            <h5 class="card-title">Footballer</h5>
+                            <p class="card-text">
+                                Active member of the college football team, demonstrating teamwork and leadership on the field. 
+                                The sport has taught me valuable lessons in discipline, strategy, and the importance of 
+                                working together towards a common goal.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Technical Skills</h2>
+                <p class="lead">Technologies and tools I'm proficient with</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card h-100 bg-dark">
+                        <div class="card-header bg-dark text-white">
+                            <h5 class="mb-0"><i class="fas fa-code me-2"></i>Programming Languages</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="row g-3">
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">HTML</span></div>
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">CSS</span></div>
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">JavaScript</span></div>
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">Node js</span></div>
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">Express js</span></div>
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">SQL</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card h-100 bg-dark">
+                        <div class="card-header bg-dark text-white">
+                            <h5 class="mb-0"><i class="fas fa-tools me-2"></i>Frameworks & Tools</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="row g-3">
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">Node.js</span></div>
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">Express.js</span></div>
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">React.js</span></div>
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">MongoDB</span></div>
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">Bootstrap</span></div>
+                                <div class="col-6"><span class="badge bg-info p-2 w-100">Git/GitHub</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Interests & Hobbies</h2>
+                <p class="lead">What I enjoy doing in my free time</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3 text-center">
+                    <i class="fas fa-futbol fa-4x text-warning mb-3"></i>
+                    <h5>Football</h5>
+                    <p>Playing football keeps me active, focused, and teaches discipline and teamwork.</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <i class="fas fa-laptop-code fa-4x text-info mb-3"></i>
+                    <h5>Coding</h5>
+                    <p>Building projects, solving problems, and exploring new technologies excite me.</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <i class="fas fa-hiking fa-4x text-primary mb-3"></i>
+                    <h5>Adventuring</h5>
+                    <p>Exploring nature and taking on outdoor challenges keeps my spirit alive.</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <i class="fas fa-atom fa-4x text-success mb-3"></i>
+                    <h5>Science</h5>
+                    <p>Curious about how things work — I love experimenting and learning about science.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2025 Swaraj Shelar. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>Developer</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
